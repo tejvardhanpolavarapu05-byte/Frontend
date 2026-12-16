@@ -1,0 +1,23 @@
+Live server
+Live preview
+es lint
+es7+
+
+HTML - Hyper text markup language
+hypertext - a text referred to another text
+markup - a set of rules that defines how content should be 
+basic structure of html 
+declaration - <!DOCTYPE html> it tells the type and version of the document
+html - root element of the document
+head - contains meta information about the document,title,metadata and third party links
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>My first webpage</title>
+    </head>
+    <body>
+        <h1>my first webpage</h1>
+        <h2>Welcome to my webpage</h2>
+    </body>
+</html> 
